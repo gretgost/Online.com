@@ -1,0 +1,21 @@
+{
+  "name": "online-com",
+  "version": "2.0.0",
+  "description": "Online.com - World Chat Application",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^17.4.2",
+    "express": "^4.21.0",
+    "express-rate-limit": "^7.5.0",
+    "express-session": "^1.19.0",
+    "helmet": "^8.0.0",
+    "maildev": "^2.2.1",
+    "nodemailer": "^9.0.3",
+    "socket.io": "^4.8.3",
+    "uuid": "^11.0.0"
+  }
+}
